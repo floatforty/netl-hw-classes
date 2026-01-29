@@ -11,6 +11,7 @@ public class Main {
         Book fiftyShades = new Book("Fifty Shades of Grey", 2011, james, 514);
         Book fracture = new Book("Fracture", 2040, spirit, 40);
 
+
         System.out.println(cthulhu);
         System.out.println("This book is " + (
             cthulhu.isBig()
@@ -20,7 +21,17 @@ public class Main {
         System.out.println(
             "Its approx. price is "
             + cthulhu.estimatePrice()
-            + " RUB"
+            + " RUB."
+        );
+        System.out.println(
+            "It" 
+            + (cthulhu.matches("of") ? " has " : " does not have ")
+            + "the word 'of' in it."
+        );
+        System.out.println(
+            "It" 
+            + (cthulhu.matches("i") ? " has " : " does not have ")
+            + "the letter 'i' in it."
         );
         System.out.println();
 
@@ -34,7 +45,17 @@ public class Main {
         System.out.println(
             "Its approx. price is "
             + fiftyShades.estimatePrice()
-            + " RUB"
+            + " RUB."
+        );
+        System.out.println(
+            "It" 
+            + (fiftyShades.matches("of") ? " has " : " does not have ")
+            + "the word 'of' in it."
+        );
+        System.out.println(
+            "It" 
+            + (fiftyShades.matches("i") ? " has " : " does not have ")
+            + "the letter 'i' in it."
         );
         System.out.println();
 
@@ -48,7 +69,17 @@ public class Main {
         System.out.println(
             "Its approx. price is "
             + fracture.estimatePrice()
-            + " RUB"
+            + " RUB."
+        );
+        System.out.println(
+            "It" 
+            + (fracture.matches("of") ? " has " : " does not have ")
+            + "the word 'of' in it."
+        );
+        System.out.println(
+            "It" 
+            + (fracture.matches("i") ? " has " : " does not have ")
+            + "the letter 'i' in it."
         );
     }
 }
